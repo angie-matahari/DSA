@@ -1,0 +1,7 @@
+The map is required to figure out whcih open brace matches the other
+
+Solution 1 may give some level of correctness - it ensures that every brace is matched but it does not ensure order
+ {}(](] will result to True
+
+Solution 2 uses the concept of a stack (which we like) here we ensure matching and order - each brace is opened and closed apptly
+but it wastes (something?), instead of closing the 

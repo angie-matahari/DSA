@@ -1,0 +1,14 @@
+So itereating over both is dumb
+Iterating over the past and checking is dumb
+    Just check this at the point of iteration
+
+
+So iterate over the prices once,
+keep track of the min_price and max_profit
+no need to evaluate a buy price if it isn't the smallest????
+
+
+
+is there a scenario where this does not meet max_profit?
+
+> 
